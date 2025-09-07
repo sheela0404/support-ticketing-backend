@@ -15,6 +15,7 @@ const getCurrentUserProfile = async (req, res) => {
 const listUsers = async (req, res) => {
   try {
     // Replace with actual DB logic to fetch all users
+    console.log('Testing');
     res.json({ message: 'List of users (not implemented)' });
   } catch (error) {
     res.status(500).json({ message: 'Server error' });
